@@ -1,15 +1,17 @@
 {
   "frames": 59,
-  "units": 1088,
+  "units": 1136,
   "reading_frames": 55,
   "pdf_pages": 56,
-  "uncertainty_rows": 1669,
-  "gap_marks": 34,
+  "uncertainty_rows": 2279,
+  "gap_marks": 87,
   "layers": {
     "paratext": 25,
-    "modern-mark": 3,
-    "body": 870,
+    "modern-mark": 6,
+    "body": 872,
     "heading": 29,
-    "note": 161
-  }
+    "note": 204
+  },
+  "reviewed": 59,
+  "changed_spans": 227
 }
